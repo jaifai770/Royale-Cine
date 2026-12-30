@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "categories": [
+    "Movie",
+    "Natok",
+    "Series",
+    "Anime",
+    "Cartoon"
+  ],
+  "titles": [
+    {
+      "id": "9a14d770-1068-43c2-abf2-1ea0bd8e9cfa",
+      "title": "Duniya takar golam",
+      "kind": "Series",
+      "genre": "Action",
+      "year": "2026",
+      "poster": "https://github.com/jaifai770/Royale-Cine/blob/main/1798648225796.jpg",
+      "banner": "https://github.com/jaifai770/Royale-Cine/blob/main/1798648256442.jpg",
+      "description": "📑 Story --  Arthik Sazib\n✍️ Dialogue & Screenplay – Arnab Zakir \n🎬 Director – Saidur Rahman Sobuj\n🎥 Cinematographer --Saidur Rahman Sobuj &  Sumon Wahid\n🎞️ Produced By  –  Prank King Entertainment\n\n🎭 Starring - Shoeb Shanto, Lamha Ansu, Tayeba Tulona, Shafiul Raj, Eshan Sabbir, Shahiduzzaman Selim, Sumon Patowary, Mukul shiraj, Fabiha Freya, Badhon Khan, Masud Alam, Raj Ariyaan ,Masud Harun, Khairul Alom, S h Mamun, Prem,  Kazi Raju, Masud Moheuddin, Sheikh Mahbub, Kamrun Nahar Ruma, Shabia rony, Jinat Rehana Luna ,Bijoy, Jui,  Noyon Tara, Mariya, Shafiz Mamun, Adnan Alamgir, Tayeb Chowdhury, Tanvir Rizvi,  Pankaj Majumder,  Saimon, Saidul Islan, Raisa, Zara, Sujat Shemul, Haidar, & Many More...\n\n\n🎬 Edit  -- Saidur Rahman Sobuj & MD Hasib\n🎬 VFX - Saidur Rahman Sobuj\n🎵Sound Design - Saidur Rahman Sobuj\n🎨Color – Mohammad Arafat \n🎼 Background Score –  BH Parvez \n🎬 Chief Assistant Director  - Tanzil Rohoman Ashik \n🎬 Assistant Director – Ariyan Sadik, Rafiq Khan\n📋 Line Producer – Shaenawaz Faisal \n📷 Photography –Bappy Ahmed & Nur Nabi\n💄Makeup – Megh Shakil \n💡Light – MD Babu Khan & Shakil Ahmed \n🎨 Publicity Design – Muhammad Munna\n🙏Special Thanks – Arthik Sazib\n\n\nFighting Director & Editor : Sufiyan Khan\nFighting Team : TIGER RACE\nFighting members : Robiul, Ariyan Ahmed Redoy, Sami, Mursalin, Chinese Sumon, Raju, Nayeim",
+      "featured": false,
+      "categories": [
+        "Natok"
+      ],
+      "episodes": [
+        {
+          "name": "Episode 1",
+          "url": "https://youtu.be/QD5TPk-OD5I?feature=shared"
+        }
+      ]
+    }
+  ]
+}
