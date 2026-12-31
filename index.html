@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta name="google-adsense-account" content="ca-pub-2469741734114596">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
@@ -117,7 +118,7 @@ function find(){const q=$('q').value.trim().toLowerCase();const hits=q?live.filt
 $('search').onkeydown=e=>{if(e.key==='Enter')$('search').click()};$('findback').onclick=()=>{$('finder').close();$('search').blur();document.body.style.overflow='';if(history.state?.rc==='find')history.back()};$('search').onclick=()=>{$('search').blur();if($('finder').open)return;history.pushState({rc:'find'},'');$('q').value='';find();$('finder').show();document.body.style.overflow='hidden';$('q').focus()};$('q').oninput=find;
 if(history.state?.rc)history.replaceState(null,'');
 // AdSense: put your own IDs here. Ads never load on the admin page.
-const ADS={client:'',slot:''};let adsLoaded=false;
+const ADS={client:'ca-pub-2469741734114596',slot:''};let adsLoaded=false;
 function loadAds(){if(adsLoaded||location.hash==='#admin'||!/^ca-pub-\d+$/.test(ADS.client))return;adsLoaded=true;const js=document.createElement('script');js.async=true;js.crossOrigin='anonymous';js.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+ADS.client;document.head.append(js);if(!ADS.slot)return;const ins=make('ins','adsbygoogle');Object.assign(ins.dataset,{adClient:ADS.client,adSlot:ADS.slot,adFormat:'auto',fullWidthResponsive:'true'});ins.style.display='block';$('adbox').append(ins);$('adbox').hidden=false;(window.adsbygoogle=window.adsbygoogle||[]).push({})}
 window.addEventListener('hashchange',()=>{if(location.hash==='#admin'){if(adsLoaded)location.reload()}else loadAds()});loadAds();
 $('prev').onclick=()=>{featureIndex--;renderHero()};$('next').onclick=()=>{featureIndex++;renderHero()};$('pause').onclick=()=>{auto=!auto;renderHero()};$('heroplay').onclick=()=>{if(featured[featureIndex])openWatch(featured[featureIndex])};$('browse').onclick=()=>$('library').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
