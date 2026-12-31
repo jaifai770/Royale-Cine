@@ -30,6 +30,30 @@
           "season": 1
         }
       ]
+    },
+    {
+      "id": "2c1c850f-0a0a-4555-baee-c58e6f0f8130",
+      "title": "Doraemon: Nobita's Great Adventure in the South Seas (1998)",
+      "kind": "Movie",
+      "genre": "Cartoon",
+      "year": "1998",
+      "poster": "https://raw.githubusercontent.com/jaifai770/Royale-Cine/main/743484362_915924788190776_7875154506907815064_n.jpg",
+      "banner": "https://raw.githubusercontent.com/jaifai770/Royale-Cine/main/IMG_8f997c74-2b60-495b-a0ef-adb5cc99fa18.jpg",
+      "description": "",
+      "featured": true,
+      "cast": "",
+      "rating": "7.1",
+      "categories": [
+        "Movie",
+        "Cartoon"
+      ],
+      "episodes": [
+        {
+          "name": "Doraemon: Nobita's Great Adventure in the South Seas (1998)",
+          "url": "https://drive.google.com/file/d/1gOnpQVYL5ks0GXbJ-Nr0f4u98b_P9Vcl/view?usp=drivesdk",
+          "season": 1
+        }
+      ]
     }
   ]
 }
