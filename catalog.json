@@ -7,5 +7,33 @@
     "Anime",
     "Cartoon"
   ],
-  "titles": []
+  "titles": [
+    {
+      "id": "0e2ece3b-349e-4a1f-8815-ab8ff7dff434",
+      "title": "All Movie Coming Soon",
+      "kind": "Movie",
+      "genre": "All",
+      "year": "",
+      "poster": "",
+      "banner": "https://raw.githubusercontent.com/jaifai770/Royale-Cine/main/file_0000000022c891fbb1bf537ec4111153.png",
+      "description": "",
+      "featured": true,
+      "cast": "",
+      "rating": "",
+      "categories": [
+        "Movie",
+        "Natok",
+        "Series",
+        "Anime",
+        "Cartoon"
+      ],
+      "episodes": [
+        {
+          "name": "All Movie Coming Soon",
+          "url": "https://drive.google.com/file/d/1ZNacIDn1_fBPY6oeCD4uIby5X4YcrtNh/view?usp=drivesdk",
+          "season": 0
+        }
+      ]
+    }
+  ]
 }
